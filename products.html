@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>商品紹介｜古着工房つむぎ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js" defer></script>
+
+</head>
+<body>
+  <main class="container">
+    <h1>商品紹介</h1>
+    <p>古着工房つむぎのおすすめ商品をご紹介します。</p>
+    <div class="product-search">
+  <label for="product-name-search">商品名で検索</label>
+  <input type="search" id="product-name-search" name="product-name-search" placeholder="商品名を入力">
+</div>
+
+
+<div class="product-filter">
+  <button type="button" data-filter="all">すべて</button>
+  <button type="button" data-filter="shirt">シャツ</button>
+  <button type="button" data-filter="denim">デニム</button>
+  <button type="button" data-filter="jacket">ジャケット</button>
+</div>
+<p id="no-results" hidden>該当する商品がありません。</p>
+<div class="product-card" data-category="shirt">
+   
+<img src="assets/product_shirt.png" alt="生成り色のヴィンテージシャツ">
+   
+  <h2>ヴィンテージシャツ</h2>
+  <p>やさしい風合いの一点もののシャツです。</p>
+  <p>価格：3,800円</p>
+  <button type="button" class="favorite-button" aria-pressed="false">♡ お気に入り</button>
+</div>
+
+
+<div class="product-card" data-category="denim">
+ <img src="assets/product_denim.png" alt="ヴィンテージデニムパンツ"> 
+  <h2>ヴィンテージデニム</h2>
+  <p>長く愛用できる、風合い豊かなデニムです。</p>
+  <p>価格：4,500円</p>
+  <button type="button" class="favorite-button" aria-pressed="false">♡ お気に入り</button>
+</div>
+
+
+<div class="product-card" data-category="jacket">
+  <img src="assets/product_jacket.png" alt="ブラウン系のヴィンテージジャケット">
+  <h2>ヴィンテージジャケット</h2>
+  <p>落ち着いた色合いで、長く楽しめる一着です。</p>
+  <p>価格：6,800円</p>
+  <button type="button" class="favorite-button" aria-pressed="false">♡ お気に入り</button>
+</div>
+
+  </main>
+</body>
+</html>
